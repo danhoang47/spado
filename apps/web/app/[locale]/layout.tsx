@@ -25,10 +25,10 @@ export function generateStaticParams() {
 const namespaces = ['common'] // List namespaces needed for the layout
 
 // Setup msw
-if (process.env.NODE_ENV === 'development' && window) {
-    const { worker } = await import('@/mocks')
-    worker.start()
-}
+// if (process.env.NODE_ENV === 'development' && window) {
+//     const { worker } = await import('@/mocks')
+//     worker.start()
+// }
 
 export default async function RootLayout({
     children,

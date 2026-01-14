@@ -1,4 +1,5 @@
 {
+  "globalEnv": ["CSRF_SECRET_KEY"],
   "$schema": "https://turborepo.com/schema.json",
   "ui": "tui",
   "tasks": {
